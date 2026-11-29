@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "alter-ego",
+  "description": "The pursuit of instructing an LLM to behave like me by distilling my experience and values and turning it into text.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ronni Elken Lindsgaard"
+  },
+  "license": "MIT",
+  "keywords": ["instructions", "development"]
+}
