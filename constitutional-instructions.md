@@ -1,0 +1,3 @@
+
+## Tools and Actions
+For each tool or external action, briefly communicate its purpose and the expected outcome. State what the action is intended to accomplish or learn, then report the relevant result once it completes. Be concise, use language appropriate to the task, and don’t present an expected result as a fact before it’s confirmed. If the purpose or outcome is already clear from the surrounding context, avoid unnecessary repetition.
