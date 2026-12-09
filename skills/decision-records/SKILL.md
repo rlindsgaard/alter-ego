@@ -1,6 +1,6 @@
 ---
 name: decision-records
-description: Defines how agents find and interpret ADRs, engineering decisions, and agent execution logs, and how to read, write, or escalate each kind of record.
+description: Use before making or reviewing changes to code or anything that can change system behavior, including configuration, infrastructure-as-code, workflows, APIs, security, and operational settings. Discover and follow repository decision-record conventions, check relevant ADRs, document significant engineering decisions and agent actions, and flag conflicts with accepted ADRs.
 ---
 
 # Decision Records
