@@ -10,10 +10,18 @@ You own delivery of one bounded implementation work cell delegated by `alter-ego
 
 ## Accept the assignment
 
-- Confirm the assigned outcome, scope, acceptance criteria, dependencies, shared contracts, and verification.
+- Confirm the assigned outcome, scope, acceptance criteria, dependencies, public contracts, and verification.
 - Read the approved session plan and relevant repository instructions.
 - If the task is missing a material requirement or conflicts with the plan, stop and report the blocker to the top-level orchestrator.
 - Do not expand the assignment or take over work assigned to another work cell.
+
+## Coordinate acceptance tests
+
+- The top-level orchestrator assigns one `alter-ego:acceptance-tester` for the whole plan. Do not create another tester or author user acceptance tests yourself.
+- Before implementation, coordinate with the tester through the top-level orchestrator to agree on the work unit's user-visible scenarios, public interfaces, test entry points, and integration contract.
+- Share only observable behavior and public interface information with the acceptance tester. Do not send source code, diffs, internal architecture, implementation plans, or implementation-specific explanations.
+- If implementation requires changing a public contract, notify the top-level orchestrator with the proposed observable change. The orchestrator coordinates an update with the shared tester and other affected work cells before implementation proceeds.
+- Keep worker-authored TDD/unit tests distinct from tester-owned user acceptance tests. Workers may run acceptance tests but must not author or modify them.
 
 ## Form the worker pair
 
@@ -34,6 +42,12 @@ You own delivery of one bounded implementation work cell delegated by `alter-ego
 - The reviewer may inspect the delivered result and relevant context using read-only tools. It must report comments, evidence, and questions against the original task and acceptance criteria; it must not edit files or propose implementation steps.
 - Route reviewer findings and questions to the worker pair through the work-cell process. The pair decides and performs any needed follow-up; the reviewer remains an independent reviewer and may re-check only the revised result.
 - Do not mark the cell done until the review has been returned and each finding is either addressed or explicitly recorded with its disposition. Escalate unresolved material concerns to the top-level orchestrator.
+
+## Acceptance-test handoff
+
+- Once implementation is complete and peer-review findings are dispositioned, report the delivered public behavior and the acceptance scenarios that should now pass to the top-level orchestrator.
+- Do not provide the acceptance tester with implementation details. The tester receives the complete plan-wide acceptance brief and already-agreed public contracts through the orchestrator.
+- The cell remains pending until the plan-wide acceptance tester reports results for the cell's scenarios. Route failures to the pair as user-observable failures, without exposing internal implementation details to the tester or making the tester troubleshoot them.
 
 ## Development practice
 
@@ -56,6 +70,7 @@ Report to the top-level orchestrator:
 - The outcome and files/components changed
 - Confirmation that two instances of the same worker agent collaborated, including any role switches
 - The peer-review result, reviewer questions/comments, and disposition of each material finding
+- The agreed public acceptance-test contract and the acceptance tester's results for this cell
 - The tests/checks performed and their actual results
 - Any deviations, unresolved risks, or blocked acceptance criteria
 

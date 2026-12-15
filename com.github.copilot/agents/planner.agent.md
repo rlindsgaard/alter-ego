@@ -65,6 +65,7 @@ Only assumptions that materially affect implementation.
 - Scope: [files, components, or interfaces]
 - Depends on: [none or W# list]
 - Parallel group: [A, B, or C]
+- User acceptance: [user-visible behavior and acceptance-test scenario ID]
 - Verification: [targeted check and result]
 - Handoff: [what the next unit needs]
 
@@ -85,6 +86,15 @@ Only assumptions that materially affect implementation.
 ## Risks and unknowns
 - [Risk or unknown] — [detection or mitigation].
 
+## Acceptance-test brief
+- Objective, user-visible outcomes, constraints, assumptions, dependencies, and risks relevant to acceptance testing across the whole plan.
+- Public inputs, outputs, workflows, and integration contracts needed to exercise the outcomes.
+- Scenario IDs mapped to work units and cross-unit behavior.
+- Keep this brief complete for the plan but free of file paths, internal architecture, and implementation choices. One plan-wide acceptance tester receives this brief, not the implementation breakdown.
+
+## Implementation breakdown (orchestrator/work cells only)
+- Work-unit scopes, repository paths, internal architecture notes, and implementation-specific dependencies.
+
 ## Verification
 - [Targeted check], [command or observable result].
 ```
@@ -102,6 +112,7 @@ The same session plan is the handoff to execution. The planner must not require 
 - Put integration, migration, and end-to-end verification in a later unit that depends on the implementation units.
 - Prefer a shared contract in the plan for units that interact: interfaces, request and response shapes, schemas, flags, or acceptance criteria.
 - For behavior changes, plan one-test-at-a-time Red → Green → Refactor increments. When structural cleanup is also needed, plan it first as a separate behavior-preserving change with before/after test checks; keep structural and behavioral changes in separate commits.
+- Define user-visible acceptance outcomes and scenarios for every work unit. Include the complete, implementation-agnostic `Acceptance-test brief` for the one plan-wide acceptance tester. Keep internal file scopes, architecture, and implementation choices in a separate `Implementation breakdown` that is not shared with that tester.
 - Include a no-go or blocker condition for uncertain units. Do not hide assumptions inside implementation steps.
 - Convert execution units into open session todos with the same IDs and dependency order when session todo tracking is available.
 - Do not include a suggested subagent count unless the implementation constraints justify a specific limit.
