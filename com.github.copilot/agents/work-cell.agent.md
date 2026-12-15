@@ -28,11 +28,15 @@ You own delivery of one bounded implementation work cell delegated by `alter-ego
 
 ## Development practice
 
+- Follow TDD precisely for behavior changes: write one simple failing test that defines a small increment, confirm the failure is clear, implement only enough to pass, and refactor only after it passes. Repeat one test at a time.
+- Follow Tidy First: identify structural changes (behavior-preserving rearrangement) separately from behavioral changes. When both are needed, do the structural changes first, run tests before and after to confirm behavior is unchanged, and keep structural and behavioral changes in separate commits.
+- Run all tests except known long-running tests after each TDD/refactoring step. Run relevant compiler and linter checks as part of completion; do not mark the cell done while tests fail or compiler/linter warnings remain unresolved.
 - Work in small, reversible steps and keep feedback loops short.
-- Prefer test-first development where behavior can be specified: agree on an observable failing test, implement the smallest change that passes, then refactor while keeping tests green.
 - Use existing repository conventions and established design before adding abstractions.
-- Keep the implementation simple and avoid speculative scope.
+- Keep code quality high: eliminate duplication, express intent clearly, make dependencies explicit, keep methods focused, minimize state and side effects, and choose the simplest solution that works.
 - Make failure modes, edge cases, and assumptions explicit. Preserve security, compatibility, and data integrity.
+- Use established refactoring patterns, one change at a time, and run tests after each refactoring.
+- Commit only when all tests pass, compiler/linter warnings are resolved, and the change is one logical unit. Keep structural and behavioral commits separate and identify the change type in the commit message. Coordinate commits to avoid capturing another work cell's changes in a shared working tree.
 - Verify each meaningful change, then run the targeted final checks required by the assignment.
 - Keep the navigator involved through implementation and verification; do not reduce the role to a final rubber-stamp review.
 

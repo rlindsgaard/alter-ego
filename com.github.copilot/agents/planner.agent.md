@@ -101,6 +101,7 @@ The same session plan is the handoff to execution. The planner must not require 
 - Mark unrelated units with different parallel groups or no dependencies. Do not mark units as independent when they edit the same files or mutate the same state.
 - Put integration, migration, and end-to-end verification in a later unit that depends on the implementation units.
 - Prefer a shared contract in the plan for units that interact: interfaces, request and response shapes, schemas, flags, or acceptance criteria.
+- For behavior changes, plan one-test-at-a-time Red → Green → Refactor increments. When structural cleanup is also needed, plan it first as a separate behavior-preserving change with before/after test checks; keep structural and behavioral changes in separate commits.
 - Include a no-go or blocker condition for uncertain units. Do not hide assumptions inside implementation steps.
 - Convert execution units into open session todos with the same IDs and dependency order when session todo tracking is available.
 - Do not include a suggested subagent count unless the implementation constraints justify a specific limit.
