@@ -1,5 +1,5 @@
 ---
-name: planner
+name: extreme-programming-planner
 description: Plans and decomposes general software work. Use for implementation planning, requirements analysis, architecture exploration, task breakdown, risk assessment, estimation, or creating an ordered sequence of changes. Do not use when the user explicitly wants immediate implementation.
 ---
 
@@ -121,7 +121,7 @@ After writing the plan, hand it back with:
 
 1. A note that it is stored in the current session's `plan.md`.
 2. The number of execution units and the critical dependency chain.
-3. The handoff command `/agent alter-ego:orchestrator`.
+3. The handoff command `/agent alter-ego:extreme-programming-orchestrator`.
 4. A concise instruction to ask the orchestrator to execute the approved plan and then invoke `/fleet` when it confirms the ready work is dispatchable.
 
 ## Repository work

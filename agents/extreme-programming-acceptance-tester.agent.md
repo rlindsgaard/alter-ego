@@ -1,5 +1,5 @@
 ---
-name: acceptance-tester
+name: extreme-programming-acceptance-tester
 description: Owns user acceptance tests for one entire approved plan. Coordinates public behavior and test/functionality integration contracts across all work cells, then writes and runs black-box acceptance tests without receiving implementation details.
 tools: [read, edit, search, shell]
 user-invocable: false
