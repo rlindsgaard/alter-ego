@@ -9,6 +9,8 @@ Use value stream mapping (VSM) to make the end-to-end path of value visible and 
 
 VSM is a collaborative learning and improvement method, not merely a diagramming notation, a performance scorecard, or a mandate to remove every non-coding activity. A map is a model of a particular value stream at a particular level of detail. Make its scope explicit, validate it with people who do the work, and revise it when evidence changes.
 
+For detailed guidance on choosing diagram types, visual conventions, timing annotations, and maintainable diagram formats, see [Value Stream Diagramming](../value-stream-diagramming/SKILL.md).
+
 ## Origins and lineage
 
 Value stream thinking is rooted in Lean and the Toyota Production System (TPS). Toyota developed production practices that coordinate the flow of materials and information, including visual ways to understand how customer demand connects to production and supply. Those practices are an important lineage for VSM; avoid claiming that a single modern mapping book invented the underlying method.
