@@ -1,6 +1,6 @@
 ---
 name: value-stream-diagramming
-description: Create, refine, and review value-stream diagrams that make customer value, work and information flow, queues, timing, controls, and feedback legible; use for VSM visualization, CI/CD maps, and phased-delivery workflows.
+description: Use when the requested deliverable is to create, refine, or review a value-stream diagram that communicates customer outcome, work/information flow, queues, timing, controls, and feedback. Do not invoke for workflow analysis when no diagram is needed.
 ---
 
 # Value Stream Diagramming

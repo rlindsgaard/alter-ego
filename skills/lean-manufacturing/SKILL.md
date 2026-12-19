@@ -1,6 +1,6 @@
 ---
 name: lean-manufacturing
-description: Apply Lean and the Toyota Way to software delivery, CI/CD, event-driven systems, and performance work by improving end-to-end value flow, quality, learning, and respect for people.
+description: Use Lean and the Toyota Way when diagnosing or improving end-to-end value flow, system-level software delivery, asynchronous work, or user-visible performance. Ground changes in observed evidence and safe experiments; a mention of CI/CD or optimization alone is not sufficient.
 ---
 
 # Lean Manufacturing and the Toyota Way
