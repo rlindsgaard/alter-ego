@@ -1,6 +1,6 @@
 ---
 name: c4-programming
-description: Apply the C4 model and architecture-as-code to document software systems at the right abstraction; use for system design, architecture reviews, onboarding, technical documentation, and diagrams such as system context, containers, components, deployment, and dynamic flows.
+description: Use the C4 model when a task needs to explain or compare software structure, runtime boundaries, dependencies, or deployment views for architecture design/review, onboarding, or maintained architecture documentation. Choose a view for a specific architecture question rather than using C4 for general technical documentation.
 ---
 
 # C4 Programming
