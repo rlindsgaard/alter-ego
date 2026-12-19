@@ -1,6 +1,6 @@
 ---
 name: validator-scaffolding
-description: Scaffold consistent repository validation by centralizing behavior in one command and wiring Git hooks, CI, and agent tools as thin adapters.
+description: Use when adding, standardizing, or troubleshooting repository validators such as static analysis, linting, formatting, or tests, especially when wiring them to Git hooks (pre-commit, Husky, or native hooks), CI, or agent tools. Keep validation behavior in one canonical command and integrations as thin adapters.
 ---
 
 # Repository Validator Scaffolding
