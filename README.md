@@ -1,6 +1,43 @@
 # alter-ego
 The pursuit of instructing an LLM to behave like me by distilling my experience and values and turning it into text.
 
+## Skill routing
+
+Choose a skill for the specific decision or deliverable, not just because a request mentions a broad topic such as coding, CI/CD, architecture, or testing. Start with one primary skill. Add a companion only when its distinct method or output is needed; do not activate an entire cluster by default.
+
+### General engineering and design
+
+- **`alter-ego-software-engineering`** is the broad guide to the author's engineering values and working principles. Use it when that style or general guidance is requested, not as a mandatory overlay on every implementation.
+- **`domain-driven-design`** is for discovering business language, rules, ownership, and model boundaries when domain complexity matters.
+- **`solid-principles`** is for concrete structural questions about cohesion, responsibilities, contracts, substitutability, interfaces, or dependencies.
+- **`dry-principle`** is for deciding whether repeated code represents shared knowledge worth extracting, especially where abstraction could cross domain boundaries.
+
+DDD, SOLID, and DRY answer different questions. Use DDD to understand the domain and its boundaries; use SOLID to reason about software structure within or across those boundaries; use DRY to judge whether repeated knowledge should be represented once. Combine them only when the task actually raises each question.
+
+### Flow and architecture views
+
+- **`lean-manufacturing`** is the improvement lens for end-to-end value, system flow, asynchronous work, or user-visible performance.
+- **`value-stream-mapping`** is the method for observing and diagnosing an end-to-end workflow, including queues, handoffs, rework, controls, and feedback.
+- **`value-stream-diagramming`** is for producing or reviewing a value-stream diagram as a deliverable.
+- **`c4-programming`** is for explaining software structure, runtime/deployment boundaries, and architecture relationships.
+
+Lean, mapping, and diagramming are related but not interchangeable: Lean frames system improvement, value-stream mapping investigates actual work flow, and diagramming communicates that flow. Use only the needed stage, or combine them when both analysis and a diagram are required. C4 describes software architecture; it is not a substitute for mapping how work reaches a customer. A process map, sequence diagram, or deployment view may be a better artifact when the question is narrower than a value stream or broader than software structure.
+
+### Cross-cutting and specialized work
+
+- **`fail-fast-principle`** is a focused lens when a task changes validation boundaries, invariants, error contracts, retry/fallback behavior, or partial-success reporting.
+- **`decision-records`** applies when a task may make or change consequential architectural or engineering decisions. Follow relevant accepted ADRs; record only material choices or execution when required/useful.
+- **`validator-scaffolding`** applies when creating or changing repository validation infrastructure and its canonical command or adapters—not simply when running checks or adding an ordinary test.
+
+These are not default companions for every code change. Use fail-fast only when failure semantics matter, decision-record guidance when a meaningful decision is in scope, and validator scaffolding when the validation system itself is being designed or changed.
+
+### Example combinations
+
+- **“Should these two similar domain modules share an abstraction?”** Start with DRY; add DDD if their domain ownership or language differs, and SOLID only if the resulting structure raises a cohesion or dependency question.
+- **“Why does a change take so long to reach users, and how should we improve it?”** Start with value-stream mapping; add Lean for improvement hypotheses and diagramming if a map is requested. Use C4 only if software-system boundaries are part of the investigation.
+- **“Document the architecture of this service for onboarding.”** Use C4. Add decision-record guidance only if the work proposes a consequential design choice, not merely to explain the current system.
+- **“Add a repository-wide lint/test gate to CI and pre-commit.”** Use validator scaffolding. Apply fail-fast thinking only if the task also requires designing the checks’ failure and reporting semantics.
+
 ## Planning and orchestration agents
 
 The plugin provides an extreme-programming workflow for Copilot CLI. Its agent names share the `extreme-programming-` prefix, making this workflow distinct from other agent groups in the plugin:
