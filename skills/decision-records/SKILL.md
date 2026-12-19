@@ -1,11 +1,21 @@
 ---
 name: decision-records
-description: Use before making or reviewing changes to code or anything that can change system behavior, including configuration, infrastructure-as-code, workflows, APIs, security, and operational settings. Discover and follow repository decision-record conventions, check relevant ADRs, document significant engineering decisions and agent actions, and flag conflicts with accepted ADRs.
+description: Use when a task may make, review, or change a consequential architectural or engineering decision. Check applicable accepted ADRs, follow repository record conventions, document material decisions when appropriate, and surface conflicts; routine implementation choices do not require records.
 ---
 
 # Decision Records
 
 Use this skill to identify, interpret, create, question, and supersede decision records.
+
+## When to use this skill
+
+Apply decision-record guidance when a task may constrain future architecture, cross component or team boundaries, change a public contract or trust model, or resolve an engineering choice with meaningful alternatives. Check relevant accepted ADRs when the planned work touches an area they govern. Do not create a record simply because code changes.
+
+Keep the record type and effort proportional to the decision:
+
+- Recommend human review for a durable architectural decision; agents do not approve ADRs.
+- Record an engineering choice when its alternatives, rationale, or consequences will matter to future maintainers.
+- Create an agent execution log when repository policy requires one or when the task has material decisions, escalations, failures, or external effects worth preserving. Routine tool use and straightforward implementation do not by themselves require a log.
 
 ## Record types
 
@@ -98,7 +108,7 @@ If no convention is found, use `docs/engineering-decisions/` as the default loca
 
 ### Execution-log discovery
 
-Look for existing agent, task, session, implementation, or execution-log conventions.
+When an execution log is required or useful for the task, look for existing agent, task, session, implementation, or execution-log conventions.
 
 If one exists, follow it.
 
@@ -337,15 +347,17 @@ Execution logs may be updated as a task evolves. Earlier entries should remain t
 
 ## Cross-record workflow
 
-For every task:
+For tasks that involve a consequential decision or require a durable audit trail:
 
 1. Discover relevant record locations and conventions.
 2. Identify applicable accepted ADRs.
 3. Identify repository and task requirements.
 4. Determine whether the choice is architectural or implementation-level.
 5. Push back on architectural conflicts.
-6. Make and log only delegated engineering decisions.
-7. Create or update the execution log using the discovered convention or fallback location.
+6. Make and record only delegated engineering decisions that are material.
+7. Create or update an execution log only when required or useful, using the discovered convention or fallback location.
+
+For routine work with no consequential decision, follow repository instructions and relevant accepted ADRs without creating a decision record or execution log.
 
 ---
 

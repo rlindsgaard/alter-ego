@@ -1,11 +1,11 @@
 ---
 name: fail-fast-principle
-description: Apply fail-fast thinking across software implementation, system and API design, code review, quality assurance, testing, and operations. Detect invalid state and violated assumptions early, report actionable errors clearly, and avoid hiding failures behind defaults or continued processing.
+description: Use fail-fast thinking when a task affects input/configuration boundaries, invariants, error contracts, retries or fallbacks, partial success, or operational failure handling. Detect invalid state close to its source and make failures actionable without treating every error as a reason to crash.
 ---
 
 # Fail-Fast Principle
 
-Use fail-fast thinking whenever technical work defines, implements, designs, tests, reviews, or operates a system. The principle is broad: it applies to code and to the contracts, workflows, and operational practices around that code.
+Use fail-fast thinking when technical work defines, implements, tests, reviews, or operates failure behavior: for example, boundary validation, invariants, dependency availability, recovery, or reporting partial results. It can inform code and the contracts, workflows, and operational practices around it; ordinary changes with no meaningful failure-semantics question do not need a separate fail-fast review.
 
 ## What fail-fast means
 
