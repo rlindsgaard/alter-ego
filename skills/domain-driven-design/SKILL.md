@@ -1,6 +1,6 @@
 ---
 name: domain-driven-design
-description: Apply Domain-Driven Design (DDD) to discover and model business domains, choose boundaries, and design software from enterprise and system architecture down to code; use when domain complexity, business language, or changing business rules drive design decisions.
+description: Use Domain-Driven Design to discover business language, rules, ownership, and model boundaries when domain complexity or changing business behavior drives design decisions. Prefer simpler structures for straightforward CRUD, thin integrations, or primarily technical complexity.
 ---
 
 # Domain-Driven Design

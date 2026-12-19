@@ -1,6 +1,6 @@
 ---
 name: solid-principles
-description: Apply Robert C. Martin's SOLID design principles pragmatically, from code-level responsibilities and interfaces to module and system boundaries; use when designing or reviewing software structure.
+description: Use SOLID pragmatically when a concrete design or review question concerns responsibility, cohesion, extension points, substitutability, interface scope, or dependency direction. Do not apply it as a checklist to routine changes or as a mandate for extra abstractions.
 ---
 
 # SOLID Design Principles

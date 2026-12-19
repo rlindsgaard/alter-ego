@@ -1,6 +1,6 @@
 ---
 name: dry-principle
-description: Apply DRY, WET, and AHA to knowledge, not syntax. Prevent premature or cross-domain abstraction while preserving maintainable, single-source representations.
+description: Use when deciding whether repeated code represents shared knowledge worth extracting, or when reviewing an abstraction for premature or cross-domain coupling. Apply DRY to knowledge rather than syntax; prefer local repetition when reuse is not established.
 ---
 
 # DRY, WET, and AHA
