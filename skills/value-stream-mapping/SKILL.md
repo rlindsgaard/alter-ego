@@ -1,6 +1,6 @@
 ---
 name: value-stream-mapping
-description: Use value stream mapping to understand and improve end-to-end value delivery, especially CI/CD pipelines, phased delivery, and workflows; map actual work, queues, feedback, and controls before proposing changes.
+description: Use value stream mapping when diagnosing or improving an end-to-end workflow with unclear lead time, queues, handoffs, rework, controls, or delayed feedback. Map observed work and information flow before proposing changes; do not map a workflow solely because it is a CI/CD pipeline.
 ---
 
 # Value Stream Mapping
